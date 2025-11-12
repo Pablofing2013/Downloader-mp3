@@ -5,6 +5,6 @@ de Youtube, el programa extraera los links contenidos en el archivo y los bajara
 
 Para usar el programa hay que ejecutar el siguiente comando suponiendo que el archivo con los links es links.txt
 
-```python
+```bash
 python3 descargar_mp3s.py links.txt
 ```
